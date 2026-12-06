@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms aardvark_payload_sniffer_reentrancy_blocked
+#print axioms aardvark_payload_sniffer_underpaid_rejected
+#print axioms aardvark_payload_sniffer_zero_owner_rejected
+#print axioms aardvark_payload_sniffer_mint_preserves_cap
+#print axioms aardvark_payload_sniffer_mint_conserves_supply_diff
+end LeanVerify
