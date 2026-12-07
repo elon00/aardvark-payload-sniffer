@@ -3,11 +3,11 @@ Multiwallet Connection & Dynamic QR Code Payment Standard
 Supports EIP-681, BIP-21 & Solana Pay Standards
 """
 
-from typing import Optional
+
 
 class MultiwalletQRGateway:
     @staticmethod
-    def generate_qr_payment_uri(network: str, recipient: str, amount: float, token_address: Optional[str] = None) -> str:
+    def generate_qr_payment_uri(network: str, recipient: str, amount: float, token_address: str | None = None) -> str:
         net = network.lower()
         if net in ("ethereum", "base", "polygon", "arbitrum", "optimism"):
             if token_address:

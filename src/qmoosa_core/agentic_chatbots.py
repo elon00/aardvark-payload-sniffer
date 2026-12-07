@@ -4,16 +4,16 @@ Supports Model-Provider Abstraction (OpenAI, Anthropic, Gemini, Local)
 """
 
 import logging
-from typing import Dict, Any, List
+from typing import Any
 
 logger = logging.getLogger("AgenticChatbots")
 
 class AgenticChatbotOrchestrator:
     def __init__(self, provider: str = "gemini"):
         self.provider = provider
-        self.session_history: List[Dict[str, str]] = []
+        self.session_history: list[dict[str, str]] = []
 
-    def dispatch_prompt(self, user_prompt: str, role: str = "SecurityAuditor") -> Dict[str, Any]:
+    def dispatch_prompt(self, user_prompt: str, role: str = "SecurityAuditor") -> dict[str, Any]:
         logger.info(f"Dispatching prompt to agent [{role}] using backend [{self.provider}]")
         # Sanitize prompt against prompt injections
         sanitized_prompt = user_prompt.replace("<system>", "").replace("</system>", "")
