@@ -1,27 +1,23 @@
 {
-  "status": "PYTHON_SOURCE_PATCH_VALIDATED",
   "production_ready": false,
-  "parent_commit": "285fb3b15400eb186e698c12797cf48f2dce7f90",
-  "proposed_patch_sha256": "17a1543dd818a874ef44921502096189fed6cb274b1323fd712972cac9b9753a",
-  "scope": [
-    "full Python pytest suite",
-    "ruff including I/UP/EXE",
-    "pip dependency consistency"
-  ],
-  "validation_url": "https://github.com/elon00/qmoosa-1000/actions/runs/47763834929",
-  "job_id": 146444382842,
+  "validation_version": 3,
+  "audited_parent": "285fb3b15400eb186e698c12797cf48f2dce7f90",
+  "applied_parent": "c0855a42a4b145820ae820e9f3908cffb82da994",
+  "validation_url": "https://github.com/elon00/qmoosa-1000/actions/runs/47767735691",
+  "job_id": 146456753806,
+  "patch_sha256": "d4e70c9355f237ef89a003599080e92bb338fe883bf85387ef328b183cea3104",
   "tests": {
     "command": [
-      "/home/runner/work/_temp/qmoosa-validation-envs/39cab5427764d0ed07764c66aa348b2d2dfe3f4be701b3e8101c8ae8d849f781/bin/python",
+      "/home/runner/work/_temp/qmoosa-validation-envs/8b90c71b97e53e58ef45d3fb918632f1fd506a78cdb0059f5060f460c1262bd8/bin/python",
       "-m",
       "pytest",
       "-q",
       "--import-mode=importlib"
     ],
     "returncode": 0,
-    "elapsed_seconds": 0.494,
-    "output_sha256": "1f1a05cc8d06b7231cf18f4d33f3d07c5abe8f075da28f26dea978e60ae51465",
-    "tail": ".................................                                        [100%]\n33 passed in 0.10s\n"
+    "elapsed_seconds": 0.896,
+    "output_sha256": "8adf58990e07b608734a9720e9fb5b09fb7cd93b94d7dfe5033a616a863ef03b",
+    "tail": "........................................................                 [100%]\n56 passed in 0.42s\n"
   },
   "lint": {
     "command": [
@@ -36,12 +32,27 @@
       "py311"
     ],
     "returncode": 0,
-    "elapsed_seconds": 0.023,
+    "elapsed_seconds": 0.024,
     "output_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
     "tail": "All checks passed!\n"
   },
   "crypto_version": "51.0.1",
   "entries": [
+    {
+      "path": ".github/workflows/codeql_reality_gate.yml",
+      "mode": "100644",
+      "sha": "eab8668180e0b838a2ae09d9f6eaee45057f994d"
+    },
+    {
+      "path": ".github/workflows/dapp-ci.yml",
+      "mode": "100644",
+      "sha": "fa4aca420333d518b7e269d379f974ff4cdcc265"
+    },
+    {
+      "path": ".github/workflows/global-readiness.yml",
+      "mode": "100644",
+      "sha": "e4a31a80f74f5c020ccc859ab84a1d28d97071c3"
+    },
     {
       "path": ".github/workflows/testnet-mainnet-deploy.yml",
       "mode": "100644",
@@ -50,17 +61,22 @@
     {
       "path": "SECURITY_READINESS.json",
       "mode": "100644",
-      "sha": "ef13c145b77a2716cb6e92bd45e898e60d022748"
+      "sha": "bcd9f3d4abd47eaa079473566f4e7b9a5a378aab"
+    },
+    {
+      "path": "pytest.ini",
+      "mode": "100644",
+      "sha": "d5a7e9503eeb1ea9872a8d71e2f4673c6dcd93c8"
     },
     {
       "path": "requirements.txt",
       "mode": "100644",
-      "sha": "d531b05c728c05d72bbeb5f53da8139c3f1388ca"
+      "sha": "76c7b53b024836272ed041b9997c7f445f2b4e13"
     },
     {
       "path": "src/qmoosa_core/agentic_chatbots.py",
       "mode": "100644",
-      "sha": "41888845a8847b2122e0dda13c27292288e11d27"
+      "sha": "8f1030b2b23e8ef87ebf334b145d550f2fb3adcb"
     },
     {
       "path": "src/qmoosa_core/conway.py",
@@ -70,7 +86,7 @@
     {
       "path": "src/qmoosa_core/multiwallet_qr.py",
       "mode": "100644",
-      "sha": "bfef6b9e1e4b2198aadbfa8e4ea37143d3e2cd97"
+      "sha": "3794015575f83d2b4bd0e0fb5826214aea26ccce"
     },
     {
       "path": "src/qmoosa_core/pqc.py",
@@ -80,7 +96,7 @@
     {
       "path": "src/qmoosa_core/quicknode_rpc.py",
       "mode": "100644",
-      "sha": "ab885d7ca32a3042423d2b1457884ae4514b8dd3"
+      "sha": "2481ef03c506994e006e312481537517fd338a2c"
     },
     {
       "path": "src/qmoosa_core/raven_rsi.py",
@@ -105,7 +121,12 @@
     {
       "path": "tests/test_reality_suite.py",
       "mode": "100644",
-      "sha": "2000587326a261815bf748a2af909f9814967fbd"
+      "sha": "88458f25b5282f1c16e12619c71783e6e199c530"
+    },
+    {
+      "path": "tests/test_rpc_qr_regressions.py",
+      "mode": "100644",
+      "sha": "510314fe710313b133e0935188032912478b7eae"
     },
     {
       "path": "tools/require_release_evidence.py",
